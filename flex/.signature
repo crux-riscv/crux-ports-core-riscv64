@@ -1,5 +1,0 @@
-untrusted comment: verify with /etc/ports/core-riscv64.pub
-RWSZ4iFjxPszOXxtmNat2fSYF+aWHB8QjYxnH7igTSUVBZ195oA7pqP5y6rdsZrPRnDOg8zXAX0Rca7Bj2T9sZ6pmqKnEluzQgE=
-SHA256 (Pkgfile) = fc17989c0526c44582026ef6d5b20bb641959570ec053978ba2548149787a669
-SHA256 (.footprint) = defb1bdb0a6829fc6d88570c4a2bad33fced18180d35347cbb765d159abdee3e
-SHA256 (flex-2.7.6.tar.gz) = d7aedd600702e6a42d221f799bcd10c274254fbfafab49b6fb9c03573e3d92de
